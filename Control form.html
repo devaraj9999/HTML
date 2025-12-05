@@ -1,0 +1,56 @@
+<form>
+
+  <fieldset>
+    <legend>User Details</legend>
+
+    <label>Name:</label>
+    <input type="text" required>
+
+    <br><br>
+
+    <label>Email:</label>
+    <input type="email" required>
+  </fieldset>
+
+  <br>
+
+  <label>Search Course:</label>
+  <input list="courses">
+
+  <datalist id="courses">
+    <option value="HTML">
+    <option value="CSS">
+    <option value="JavaScript">
+    <option value="React">
+  </datalist>
+
+  <br><br>
+
+  <label>Select Technology:</label>
+  <select>
+    <optgroup label="Frontend">
+      <option>HTML</option>
+      <option>CSS</option>
+    </optgroup>
+
+    <optgroup label="Backend">
+      <option>NodeJS</option>
+      <option>Python</option>
+    </optgroup>
+  </select>
+
+  <br><br>
+
+  <label>Skill Level:</label>
+  <meter value="0.6" min="0" max="1">60%</meter>
+
+  <br><br>
+
+  <label>Profile Upload Progress:</label>
+  <progress value="80" max="100"></progress>
+
+  <br><br>
+
+  <button type="submit">Submit</button>
+
+</form>

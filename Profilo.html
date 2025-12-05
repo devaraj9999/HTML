@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Devaraj Portfolio</title>
+    <style>
+        /*========== GLOBAL ==========*/
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f7f9fc;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /*========== HEADER ==========*/
+        header {
+            background-color: #222;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        header p {
+            margin: 5px 0 0;
+            color: #cccccc;
+        }
+
+        /*========== NAVBAR ==========*/
+        nav {
+            background: #444;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00c8ff;
+        }
+
+        /*========== HERO SECTION ==========*/
+        .hero {
+            background: #e3f2fd;
+            padding: 60px;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 32px;
+        }
+
+        /*========== ABOUT SECTION ==========*/
+        #about {
+            padding: 40px;
+            background: white;
+        }
+
+        #about p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        /*========== PROJECTS GRID ==========*/
+        #projects {
+            padding: 40px;
+            background: #f1f1f1;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            transition: 0.3s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            background: #e3f2fd;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            font-size: 24px;
+        }
+
+        /*========== CONTACT SECTION ==========*/
+        #contact {
+            padding: 40px;
+            background: white;
+        }
+        #contact a {
+            color: #0077ff;
+            font-weight: bold;
+        }
+
+        /*========== FOOTER ==========*/
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        /*========== RESPONSIVE ==========*/
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Devaraj Patil</h1>
+    <p>Frontend Developer | Learner | Designer</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+    <h2>Welcome to My Portfolio</h2>
+    <p>I am actively learning HTML, CSS & JavaScript every day.</p>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! My name is <b>Devaraj</b>. I am passionate about frontend development and improving my skills 
+       in HTML, CSS, JavaScript, and responsive web design.</p>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <h3>Project 1</h3>
+            <p>Simple Landing Page using HTML & CSS</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 2</h3>
+            <p>Student Result Table with styling</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 3</h3>
+            <p>Audio & Video Player Webpage</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 4</h3>
+            <p>Image Gallery using CSS Grid</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <b>devaraj@example.com</b></p>
+    <p>LinkedIn: <a href="https://linkedin.com" target="_blank">Click Here</a></p>
+</section>
+
+<footer>
+    <p>© 2025 Devaraj Portfolio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
